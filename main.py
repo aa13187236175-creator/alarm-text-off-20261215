@@ -4,7 +4,7 @@ import os
 
 TEXT = (
     "It's 5 A.M. and your snooze button has filed a restraining order; "
-    "get up and we'll both pretend this is a lifestyle."
+    "get up and we'll both pretend you're a morning person."
 )
 
 
